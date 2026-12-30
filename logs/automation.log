@@ -1,0 +1,550 @@
+12:45:52.041 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+12:45:52.547 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+12:45:53.384 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+12:45:53.406 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+12:45:59.190 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Exxpected Message
+12:50:29.886 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+12:50:30.313 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+12:50:31.281 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+12:50:31.296 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+12:50:33.161 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Exxpected Message
+12:52:18.205 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+12:52:18.652 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+12:52:19.553 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+12:52:19.563 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+12:52:23.746 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Exxpected Message
+12:55:24.665 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:18)oggger - ********* Starting TC001_AccountRegistrationTest **********
+12:55:25.511 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:23)oggger - Clicked myAccount
+12:55:26.957 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:26)oggger - Clicked Register
+12:55:26.985 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:29)oggger - Providing Customer Deetails
+12:55:30.849 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:40)oggger - Validating Exxpected Message
+21:49:21.417 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+21:49:21.654 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+21:49:22.285 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+21:49:22.291 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+21:49:26.161 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Exxpected Message
+21:49:26.217 [main] ERROR testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:43)oggger - Test Failed
+22:24:54.755 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+22:24:55.077 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+22:24:55.871 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+22:24:55.876 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+22:24:59.276 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Exxpected Message
+22:24:59.311 [main] ERROR testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:43)oggger - Test Failed
+22:26:43.077 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+22:26:43.542 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+22:26:45.316 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+22:26:45.328 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+22:26:48.909 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Exxpected Message
+22:26:51.932 [main] ERROR testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:43)oggger - Test Failed
+22:29:24.468 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+22:29:24.879 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+22:29:25.596 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+22:29:25.613 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+22:29:27.290 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Exxpected Message
+22:29:29.337 [main] ERROR testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:43)oggger - Test Failed
+22:29:37.949 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+22:29:38.223 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+22:29:39.152 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+22:29:39.162 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+22:29:43.816 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Exxpected Message
+22:29:43.872 [main] ERROR testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:43)oggger - Test Failed
+22:29:54.942 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+22:29:55.158 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+22:29:56.033 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+22:29:56.049 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+22:29:58.553 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Exxpected Message
+22:29:58.605 [main] ERROR testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:43)oggger - Test Failed
+22:32:03.907 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+22:32:05.767 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+22:32:08.210 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+22:32:08.573 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+22:32:08.717 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+22:32:08.945 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+22:32:09.343 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+22:32:09.459 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+22:32:10.572 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+22:32:10.577 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+22:32:11.840 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+22:32:11.842 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+22:32:17.183 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Exxpected Message
+22:32:17.502 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Exxpected Message
+22:32:17.668 [TestNG-tests-1] ERROR testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:43)oggger - Test Failed
+22:32:17.714 [TestNG-tests-2] ERROR testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:43)oggger - Test Failed
+22:32:18.246 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Exxpected Message
+22:32:18.353 [TestNG-tests-3] ERROR testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:43)oggger - Test Failed
+22:32:55.665 [TestNG-test-chromeTest-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+22:32:56.136 [TestNG-test-chromeTest-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+22:32:56.943 [TestNG-test-chromeTest-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+22:32:56.949 [TestNG-test-chromeTest-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+22:33:00.349 [TestNG-test-chromeTest-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Exxpected Message
+22:33:00.425 [TestNG-test-chromeTest-1] ERROR testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:43)oggger - Test Failed
+22:33:05.071 [TestNG-test-edgeTest-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+22:33:05.459 [TestNG-test-edgeTest-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+22:33:06.311 [TestNG-test-edgeTest-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+22:33:06.316 [TestNG-test-edgeTest-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+22:33:09.131 [TestNG-test-edgeTest-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Exxpected Message
+22:33:09.169 [TestNG-test-edgeTest-1] ERROR testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:43)oggger - Test Failed
+22:46:51.432 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+22:46:51.898 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+22:46:53.388 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+22:46:53.728 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+22:46:58.369 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+22:46:58.662 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+22:47:01.906 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+22:47:01.970 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+22:47:02.002 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+22:47:02.360 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+22:47:04.278 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+22:47:04.361 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+22:47:09.564 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Exxpected Message
+22:47:09.772 [TestNG-tests-3] ERROR testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:43)oggger - Test Failed
+22:47:15.654 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Exxpected Message
+22:47:16.912 [TestNG-tests-1] ERROR testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:43)oggger - Test Failed
+22:47:17.346 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Exxpected Message
+22:47:17.521 [TestNG-tests-2] ERROR testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:43)oggger - Test Failed
+12:39:18.643 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:17)oggger - ***********TC002_LoginTest****************
+12:39:24.974 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:24)oggger - Login Credentials
+12:46:05.795 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+12:46:06.307 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+12:46:07.934 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+12:46:08.016 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+12:46:16.268 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Expected Message
+12:46:16.671 [main] ERROR testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:43)oggger - Test Failed
+19:36:58.456 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:17)oggger - ********* Starting TC001_AccountRegistrationTest **********
+19:36:58.806 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:22)oggger - Clicked myAccount
+19:36:59.430 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:25)oggger - Clicked Register
+19:36:59.439 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:28)oggger - Providing Customer Deetails
+19:37:03.498 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:39)oggger - Validating Expected Message
+19:37:03.566 [main] ERROR testCases.TC001_AccountRegistrationTest.verify_account_Registration(TC001_AccountRegistrationTest.java:43)oggger - Test Failed
+19:58:36.864 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:36.882 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:38.841 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:38.847 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:38.913 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:38.918 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:39.006 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:39.009 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:39.065 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:39.066 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:39.108 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:39.111 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:39.318 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:39.324 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:39.464 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:39.472 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:39.524 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:39.526 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:39.584 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:39.587 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:39.638 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:39.641 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:39.682 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:39.684 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:39.720 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:39.721 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:39.755 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:39.757 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:39.798 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:39.802 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:39.839 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:39.840 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:39.880 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:39.883 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:39.916 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:39.917 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:39.948 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:39.952 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:39.995 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:39.997 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:40.035 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:40.038 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:40.073 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:40.076 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:40.113 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:40.115 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:40.155 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:40.156 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:40.188 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:40.190 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:40.220 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:40.222 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:40.266 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:40.268 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:40.297 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:40.299 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:40.332 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+19:58:40.334 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+19:58:40.383 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+19:58:53.473 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+19:58:53.479 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+19:59:06.122 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+19:59:06.130 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+19:59:18.714 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+19:59:18.718 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+19:59:31.782 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+19:59:31.792 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+19:59:43.915 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+19:59:43.925 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+19:59:56.002 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+19:59:56.019 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:00:08.741 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:00:08.755 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:00:21.949 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:00:21.951 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:00:34.293 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:00:34.296 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:03:33.572 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:33.594 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:34.888 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:34.890 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:34.934 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:34.936 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:34.995 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:34.997 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:35.087 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:35.089 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:35.151 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:35.154 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:35.206 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:35.211 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:35.268 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:35.272 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:35.340 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:35.347 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:35.440 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:35.443 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:35.568 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:35.583 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:35.872 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:35.874 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:36.088 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:36.123 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:36.236 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:36.240 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:36.332 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:36.333 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:36.371 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:36.374 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:36.447 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:36.451 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:36.503 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:36.509 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:36.577 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:36.579 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:36.619 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:36.622 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:36.655 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:36.657 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:36.687 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:36.689 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:36.720 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:36.722 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:36.768 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:36.770 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:36.801 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:36.803 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:36.830 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:36.835 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:36.912 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:36.914 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:36.969 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:36.979 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:37.014 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:03:37.015 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:03:37.071 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:03:48.781 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:03:48.786 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:04:00.512 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:04:00.516 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:04:13.509 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:04:13.513 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:04:25.556 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:04:25.559 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:04:37.072 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:04:37.076 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:04:48.767 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:04:48.770 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:05:03.436 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:05:03.440 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:05:16.458 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:05:16.461 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:05:28.634 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:05:28.639 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:14:50.146 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:24.824 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:24.856 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:27.348 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:27.364 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:27.543 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:27.554 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:27.712 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:27.716 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:27.803 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:27.808 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:27.906 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:27.911 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:28.000 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:28.006 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:28.123 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:28.125 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:28.205 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:28.207 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:28.284 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:28.287 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:28.350 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:28.353 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:28.468 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:28.473 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:28.581 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:28.585 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:28.691 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:28.695 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:28.788 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:28.792 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:28.874 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:28.878 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:29.007 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:29.009 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:29.097 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:29.099 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:29.172 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:29.174 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:29.245 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:29.249 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:29.314 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:29.316 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:29.371 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:29.378 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:29.441 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:29.445 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:29.506 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:29.508 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:29.573 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:29.573 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:29.623 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:29.628 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:29.697 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:29.699 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:29.748 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:29.751 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:29.838 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:25:29.842 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:25:30.089 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:25:43.970 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:25:43.981 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:25:56.645 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:25:56.651 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:26:08.846 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:26:08.853 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:26:20.975 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:26:20.982 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:26:33.171 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:26:33.174 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:26:44.882 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:26:44.896 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:26:56.661 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:26:56.668 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:27:08.947 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:27:08.954 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:27:21.090 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:55)oggger - TC003_LoginDDT Finished
+20:27:21.094 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+21:15:44.477 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:44.494 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:45.645 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:45.650 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:45.732 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:45.734 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:45.813 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:45.816 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:45.888 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:45.894 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:45.961 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:45.963 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:46.028 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:46.031 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:46.142 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:46.144 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:46.193 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:46.209 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:46.261 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:46.265 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:46.328 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:46.329 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:46.426 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:46.429 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:46.625 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:46.639 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:46.728 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:46.732 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:46.793 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:46.795 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:46.840 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:46.843 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:46.912 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:46.916 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:47.093 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:47.098 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:47.326 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:47.333 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:47.420 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:47.422 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:47.460 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:47.462 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:47.505 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:47.509 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:47.561 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:47.563 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:47.627 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:47.631 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:47.667 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:47.668 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:47.719 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:47.721 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:47.788 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:47.803 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:47.855 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:47.858 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:47.897 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:47.901 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:47.937 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:47.938 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:47.980 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:47.985 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:48.043 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+21:15:48.045 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+21:15:48.094 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+21:16:02.112 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+21:16:02.123 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+21:16:15.287 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+21:16:15.298 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+21:16:27.994 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+21:16:27.997 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+21:16:40.613 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+21:16:40.618 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+21:16:53.294 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+21:16:53.296 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+21:17:05.264 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+21:17:05.269 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+21:17:17.296 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+21:17:17.298 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+21:17:29.623 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+21:17:29.626 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+21:17:41.585 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+21:17:41.588 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+21:17:45.373 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+20:14:27.673 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:27.709 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:30.121 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:30.130 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:30.231 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:30.234 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:30.323 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:30.327 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:30.406 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:30.409 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:30.462 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:30.464 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:30.531 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:30.533 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:30.597 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:30.599 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:30.679 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:30.682 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:30.739 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:30.743 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:30.807 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:30.810 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:30.864 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:30.866 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:30.928 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:30.937 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:30.999 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:31.004 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:31.075 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:31.077 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:31.172 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:31.178 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:31.316 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:31.317 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:31.385 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:31.387 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:31.449 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:31.451 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:31.502 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:31.506 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:31.548 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:31.548 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:31.621 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:31.632 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:31.685 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:31.689 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:31.778 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:31.784 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:32.075 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:32.086 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:32.148 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:32.158 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:32.215 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:32.217 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:32.288 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:32.291 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:32.346 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:32.348 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:32.405 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:32.407 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:32.481 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:32.484 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:32.754 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /xl/_rels/workbook.xml.rels
+20:14:32.773 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection.parseRelationshipsPart(PackageRelationshipCollection.java:307)oggger - Parsing relationship: /_rels/.rels
+20:14:32.952 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:14:48.314 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+20:14:48.329 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:15:01.929 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+20:15:01.940 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:15:18.127 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+20:15:18.131 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:15:31.741 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+20:15:31.747 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:15:44.707 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+20:15:44.712 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:15:57.194 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+20:15:57.198 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:16:09.892 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+20:16:09.896 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:16:22.451 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+20:16:22.454 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:16:34.824 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+20:16:34.829 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:18)oggger - *****Starting TC003_LoginDDT*******
+20:16:38.218 [main] INFO  testCases.TC003_LoginDDT.verifyLoginDDT(TC003_LoginDDT.java:56)oggger - TC003_LoginDDT Finished
+20:25:58.370 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:17)oggger - ***********TC002_LoginTest****************
+20:25:59.735 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:25)oggger - Login Credentials
+22:51:20.619 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:17)oggger - ***********TC002_LoginTest****************
+22:51:22.104 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:25)oggger - Login Credentials
+22:54:42.326 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:17)oggger - ***********TC002_LoginTest****************
+22:54:44.191 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:25)oggger - Login Credentials
+22:59:01.349 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:17)oggger - ***********TC002_LoginTest****************
+22:59:02.214 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:25)oggger - Login Credentials
+23:01:21.242 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:17)oggger - ***********TC002_LoginTest****************
+23:01:22.076 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:25)oggger - Login Credentials
+11:43:19.496 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:17)oggger - ***********TC002_LoginTest****************
+11:43:20.291 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:25)oggger - Login Credentials
+11:44:36.408 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:17)oggger - ***********TC002_LoginTest****************
+11:44:37.219 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:25)oggger - Login Credentials
+11:51:11.529 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:17)oggger - ***********TC002_LoginTest****************
+11:51:12.286 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:25)oggger - Login Credentials
+11:57:18.945 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:17)oggger - ***********TC002_LoginTest****************
+11:57:19.664 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:25)oggger - Login Credentials
+12:02:21.281 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:17)oggger - ***********TC002_LoginTest****************
+12:02:22.063 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:25)oggger - Login Credentials
+12:11:55.586 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:17)oggger - ***********TC002_LoginTest****************
+12:11:56.379 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:25)oggger - Login Credentials
+12:16:56.459 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:17)oggger - ***********TC002_LoginTest****************
+12:16:57.224 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:25)oggger - Login Credentials
+12:20:48.533 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:17)oggger - ***********TC002_LoginTest****************
+12:20:49.201 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:25)oggger - Login Credentials
+12:22:53.937 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:17)oggger - ***********TC002_LoginTest****************
+12:22:54.333 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:25)oggger - Login Credentials
+12:35:10.050 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:17)oggger - ***********TC002_LoginTest****************
+12:35:10.968 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:25)oggger - Login Credentials
+12:44:31.849 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:17)oggger - ***********TC002_LoginTest****************
+12:44:33.069 [main] INFO  testCases.TC002_LoginTest.verifyLogin(TC002_LoginTest.java:25)oggger - Login Credentials
